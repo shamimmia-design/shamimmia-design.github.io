@@ -97,3 +97,9 @@ A static GitHub Pages site **cannot take card payments directly** — there is n
 - **Payoneer** — for direct clients and remote roles, by agreed milestones.
 
 If Sam later wants real on-site checkout, that needs a payment link (e.g. a Payoneer payment request link or a Stripe Payment Link) pasted into the same buttons — the design does not change.
+
+## SEO (added 30 Nov 2026)
+
+On-page SEO is built into `index.html`: keyword title + meta description (KDP paperback designer — word search, coloring, sudoku, mazes, dot marker, journals, logbooks, planners), canonical URL, Open Graph/Twitter cards, and JSON-LD schema (Person, ProfessionalService with the full service list, WebSite, FAQPage with all 8 FAQs). `sitemap.xml` and `robots.txt` sit in the repo root.
+
+**Remaining step — Google Search Console (Sam, one time, ~5 min):** go to search.google.com/search-console signed in with shamimmia19961@gmail.com → Add property → URL prefix → `https://shamimmia-design.github.io/` → verify with the HTML-tag method (send Muse the meta tag code and Muse will add it to the site) → then submit `sitemap.xml` under Sitemaps. This is how Google gets told the site exists; ranking then builds over weeks as the profile links (LinkedIn — done, Behance) and any future content point at it. No honest method puts a brand-new site at #1 instantly.
